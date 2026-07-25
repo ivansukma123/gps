@@ -1,0 +1,10 @@
+{
+  "name":"GPS Speedometer Pro 3",
+  "short_name":"GPS Speedo",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#07111f",
+  "theme_color":"#07111f",
+  "description":"Speedometer GPS, navigasi, analisis perjalanan dan baterai kendaraan listrik.",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
